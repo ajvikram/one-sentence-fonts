@@ -2,7 +2,7 @@
 
 Six free fonts. An AI agent drew each one as code, starting from one sentence.
 
-**[Try them in your browser](https://ajvikram.github.io/one-sentence-fonts/)**
+**[Try them in your browser](https://ajvikram.github.io/one-sentence-fonts/)**, or [watch one of them fall asleep](https://ajvikram.github.io/one-sentence-fonts/past-bedtime/).
 
 [![Six sample words, each in a different font](preview.png)](https://ajvikram.github.io/one-sentence-fonts/)
 
