@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fonts from one sentence</title>
+<meta name="description" content="Six free fonts, each drawn as code by an AI agent from one sentence. Type to try them, then download.">
+<meta property="og:title" content="Fonts from one sentence">
+<meta property="og:description" content="Six free fonts drawn as code by an AI agent. One of them falls asleep if your word is too long.">
+<meta property="og:image" content="https://ajvikram.github.io/one-sentence-fonts/preview.png">
+<meta property="og:url" content="https://ajvikram.github.io/one-sentence-fonts/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%232f3a8f'/%3E%3Cpath d='M8 9h13L10 23h14' fill='none' stroke='%23ffd3df' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Jam;src:url(fonts/jam-roly.otf);font-display:block}
+@font-face{font-family:Bedtime;src:url(fonts/past-bedtime.otf);font-display:block}
+@font-face{font-family:Objection;src:url(fonts/objection.otf);font-display:block}
+@font-face{font-family:Kettle;src:url(fonts/kettle-mono.otf);font-display:block}
+@font-face{font-family:Matinee;src:url(fonts/velvet-matinee.otf);font-display:block}
+@font-face{font-family:Lunar;src:url(fonts/lunar-line.otf);font-display:block}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#111;font:17px/1.5 Lunar,Avenir,"Segoe UI",sans-serif;overflow-x:clip}
+header,section,footer{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+header{padding-bottom:28px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 14px;font-weight:400}
+header p{max-width:56ch;margin:0 0 24px}
+label{display:block}
+#words{display:block;width:100%;max-width:640px;margin-top:6px;padding:12px 14px;font:20px/1.3 Lunar,sans-serif;color:#111;background:#fff;border:2px solid #111;border-radius:0}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+nav a{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:.16em max(5vw,16px) .2em;color:var(--fg);background:var(--bg);text-decoration:none}
+nav b{font:clamp(38px,6vw,76px)/1.14 var(--face);white-space:nowrap;overflow:hidden;flex:0 1 auto}
+nav.typed span{display:none}
+nav a{min-height:calc(clamp(38px,6vw,76px)*1.5)}
+nav span{flex:0 0 24em;font-size:16px;line-height:1.35}
+section{position:relative;isolation:isolate;overflow:hidden;color:var(--fg);background:var(--bg);padding-bottom:clamp(40px,5vw,80px)}
+section>svg{position:absolute;z-index:-1;pointer-events:none}
+h2{font:clamp(30px,4vw,44px)/1.1 var(--face);margin:0 0 6px}
+blockquote{margin:0;max-width:44ch;font-size:20px;line-height:1.4}
+.type{font:var(--size,96px)/var(--lead,1.08) var(--face);margin:clamp(20px,3vw,44px) 0;white-space:pre-wrap;overflow-wrap:break-word;outline-offset:12px;caret-color:var(--fg);max-width:1240px}
+.row{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.row label{display:flex;align-items:center;gap:12px;min-height:44px}
+input[type=range]{width:170px;height:44px;accent-color:var(--fg)}
+.get{display:inline-block;padding:11px 20px;color:var(--bg);background:var(--fg);text-decoration:none}
+.set{font:clamp(24px,2.9vw,34px)/1.3 var(--face);max-width:30em;margin:28px 0 14px;overflow-wrap:anywhere}
+#velvet-matinee .set{font-size:clamp(34px,4.2vw,52px)}
+.weak{max-width:62ch;margin:0}
+footer{background:#111;color:#fff}
+footer h2{font:clamp(28px,3.4vw,40px)/1.1 Lunar,sans-serif}
+footer p{max-width:64ch}
+footer a{color:inherit}
+textarea{display:block;width:100%;max-width:640px;min-height:84px;margin:8px 0 14px;padding:12px;font:18px/1.4 Lunar,sans-serif}
+button{min-height:44px;padding:10px 20px;font:inherit;border:0;background:#fff;color:#111;cursor:pointer}
+@media(max-width:900px){nav span{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Fonts from one sentence</h1>
+  <p>An AI agent drew each of these six fonts as code, starting from one sentence. They are real, installable and free. The text on this page is set in one of them.</p>
+  <label for="words">Try your own words in all six</label>
+  <input id="words" maxlength="60" autocomplete="off" placeholder="Type here">
+</header>
+<nav aria-label="Fonts"></nav>
+<main></main>
+<footer>
+  <h2>How they were made</h2>
+  <p>Nobody dragged a curve. The agent gets a sentence and a drawing brief written by another AI, then writes a program that draws every letter from lines and curves. The program builds the font, spaces it and renders a picture. The agent looks at the picture, finds what is ugly, and changes the code. Each font took six to twelve rounds.</p>
+  <p>The agents were told not to open or trace any existing font. The styles are still familiar ones, so you may see relatives of fonts you know.</p>
+  <p>Basic English letters, figures and punctuation only. One weight each. No accents yet. License: <a href="OFL.txt">SIL Open Font License</a>.</p>
+  <form id="ask">
+    <label for="wish">Which font should be next? Describe it in one sentence.</label>
+    <textarea id="wish" required maxlength="200"></textarea>
+    <button>Ask on GitHub</button>
+  </form>
+</footer>
+<script>
+{
+const REPO = "ajvikram/one-sentence-fonts";
+const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz 0123456789 .,:;!?-'\"&()/";
+const fonts = [
+  {id: "jam-roly", name: "Jam Roly", face: "Jam", bg: "#c8193c", fg: "#ffe3c9", size: 128, sample: "Warm custard,\nsticky pudding & jam",
+   ask: "A heavy, soft, friendly serif, like the lettering on a 1970s cookie tin.",
+   weak: "Still weak: g is darker than its neighbours, and x and k nearly touch when they meet.",
+   art: `<svg viewBox="0 0 400 400" style="right:-90px;top:-70px;width:min(44vw,460px)"><circle cx="200" cy="200" r="190" fill="#a90f30"/><path d="M200 200c0-22 34-22 34 6 0 40-76 44-76-10 0-66 124-72 124 14 0 94-172 98-172-16 0-122 220-124 220 18 0 150-268 150-268-20" fill="none" stroke="#c8193c" stroke-width="20" stroke-linecap="round"/></svg>`},
+  {id: "past-bedtime", name: "Past Bedtime", face: "Bedtime", apart: 1, bg: "#2f3a8f", fg: "#ffd3df", size: 112, sample: "Unfortunately\nresponsibilities\nare exhausting",
+   ask: "A font that gets sleepier the longer the word is.",
+   weak: "Still weak: k and G are a tangle just before they lie down, and past the eighth letter you read the word, not the letters. Like most evenings.",
+   art: `<svg viewBox="0 0 300 300" style="right:4vw;top:30px;width:min(26vw,250px)"><path d="M190 30a120 120 0 1 0 80 190A130 130 0 0 1 190 30Z" fill="#4453b8"/></svg>`},
+  {id: "objection", name: "Objection", face: "Objection", bg: "#ffe45c", fg: "#1c2a5e", size: 112, sample: "Your Honour, I object!\nTerms & Conditions Apply",
+   ask: "Comic-book handwriting that went to law school.",
+   weak: "Still weak: k and x are cramped, w is too stiff to be funny, and the grin in e closes up at small sizes.",
+   art: `<svg width="100%" height="100%" style="inset:0"><defs><pattern id="ruled" width="40" height="44" patternUnits="userSpaceOnUse"><path d="M0 43.5H40" stroke="#e2bf2a"/></pattern></defs><rect width="100%" height="100%" fill="url(#ruled)"/><path d="M0 0V4000" transform="translate(8)" stroke="#e8506a" stroke-width="2"/></svg>`},
+  {id: "kettle-mono", name: "Kettle Mono", face: "Kettle", bg: "#9bd6cf", fg: "#0c3a3c", size: 34, lead: 1.4, code: 1,
+   sample: `def brew(cups, l1=0, O0="tea"):\n    if cups <= 0 or not O0:\n        return {"error": "no water"}\n    return [l1 + i for i in range(cups)]\n\n0O 1lI |!i {}()[] <= >= != -> => && ||`,
+   ask: "A coding font that is warm like an old kitchen appliance, where 0 and O, or 1, l and I, can never be mixed up.",
+   weak: "Still weak: the & is crowded, a is a little dark at the foot, and the curl on Q is close to a gimmick.",
+   art: `<svg viewBox="0 0 400 400" style="right:-60px;bottom:-60px;width:min(40vw,420px)"><path d="M90 190C90 120 140 84 205 84S320 120 320 190L340 330H70Z" fill="#83c6be"/><path d="M322 200c40-6 40-70 78-78l8 26c-26 10-24 90-80 110Z" fill="#83c6be"/><path d="M110 120C110 20 300 20 300 120" fill="none" stroke="#83c6be" stroke-width="18"/><circle cx="205" cy="70" r="14" fill="#83c6be"/></svg>`},
+  {id: "velvet-matinee", name: "Velvet Matinee", face: "Matinee", bg: "#17080f", fg: "#f7dbe2", size: 150, lead: 1, sample: "OPENING NIGHT\nChampagne & Shadows",
+   ask: "Tall, elegant poster letters for a 1920s theatre on opening night.",
+   weak: "Still weak: m and w look pale, capital I and small l are nearly twins, and thin lines vanish below about 40 pixels.",
+   art: `<svg width="100%" height="100%" style="inset:0"><defs><linearGradient id="fold"><stop offset="0" stop-color="#17080f"/><stop offset=".55" stop-color="#4a0d22"/><stop offset="1" stop-color="#17080f"/></linearGradient><pattern id="curtain" width="84" height="100" patternUnits="userSpaceOnUse"><rect width="84" height="100" fill="url(#fold)"/></pattern></defs><rect width="100%" height="100%" fill="url(#curtain)" opacity=".55"/></svg>`},
+  {id: "lunar-line", name: "Lunar Line", face: "Lunar", bg: "#d5d7dc", fg: "#15171c", size: 104, sample: "Shackleton Rim, Gate 12\nMind the low gravity",
+   ask: "Clean signs for a metro on the Moon: a geometric sans, calm, a little futuristic, easy to read from far away.",
+   weak: "Still weak: Q, w and r, and the colon sits low between figures.",
+   art: `<svg viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" style="left:0;bottom:0;width:100%;height:46%"><ellipse cx="600" cy="620" rx="1300" ry="480" fill="#c3c6cd"/><ellipse cx="300" cy="236" rx="86" ry="16" fill="#b2b6bf"/><ellipse cx="930" cy="210" rx="130" ry="20" fill="#b2b6bf"/><ellipse cx="640" cy="276" rx="60" ry="11" fill="#b2b6bf"/></svg>`},
+];
+const code = " +=*<>[]{}|\\_~^#@$%`";
+const $ = id => document.getElementById(id);
+const look = f => `--bg:${f.bg};--fg:${f.fg};--face:${f.face},sans-serif`;
+
+document.querySelector("nav").innerHTML = fonts.map(f => `<a href="#${f.id}" style="${look(f)}"><b>${f.name}</b><span>${f.ask}</span></a>`).join("");
+document.querySelector("main").innerHTML = fonts.map(f => `
+<section id="${f.id}" style="${look(f)};--lead:${f.lead || 1.08}">${f.art}
+  <h2>${f.name}</h2>
+  <blockquote>"${f.ask}"</blockquote>
+  <div class="type" id="${f.id}-type" role="textbox" aria-multiline="true" aria-label="Try ${f.name}" spellcheck="false"></div>
+  <div class="row">
+    <a class="get" href="fonts/${f.id}.otf" download>Download ${f.name}</a>
+    <label>Size <input type="range" id="${f.id}-size" min="10" max="260" value="${f.size}"></label>
+    <span>Click the words to change them.</span>
+  </div>
+  <p class="set"></p>
+  <p class="weak">${f.weak}</p>
+</section>`).join("");
+
+const stripes = [...document.querySelectorAll("nav b")];
+$("words").addEventListener("input", e => {
+  const text = e.target.value.trim();
+  document.querySelector("nav").classList.toggle("typed", text !== "");
+  stripes.forEach((b, i) => {
+    b.textContent = text || fonts[i].name;
+    b.style.fontSize = "";
+    const room = b.clientWidth / b.scrollWidth;
+    if (room < 1) b.style.fontSize = parseFloat(getComputedStyle(b).fontSize) * room * .98 + "px";
+  });
+});
+
+for (const f of fonts) {
+  const box = $(f.id + "-type"), size = $(f.id + "-size"), section = $(f.id);
+  box.textContent = f.sample;
+  section.querySelector(".set").textContent = f.apart ? [...letters].join(" ") : letters + (f.code ? code : "");
+  try { box.contentEditable = "plaintext-only"; } catch { box.contentEditable = "true"; }
+  const set = px => box.style.setProperty("--size", px + "px");
+  size.addEventListener("input", () => set(size.value));
+  set(f.size);
+  // Start as large as the longest line allows. On a phone lines may wrap, words may not.
+  document.fonts.load(`40px ${f.face}`).then(() => {
+    let px = f.size;
+    const over = () => box.scrollWidth > box.clientWidth;
+    box.style.whiteSpace = "pre";
+    while (over() && px > (f.code ? 10 : innerWidth * .14)) set(--px);
+    box.style.whiteSpace = "";
+    box.style.overflowWrap = "normal";
+    while (over() && px > 14) set(--px);
+    box.style.overflowWrap = "";
+    size.value = px;
+  });
+}
+
+$("ask").addEventListener("submit", e => {
+  e.preventDefault();
+  location.href = `https://github.com/${REPO}/issues/new?title=Font%20request&body=${encodeURIComponent($("wish").value)}`;
+});
+}
+</script>
+</body>
+</html>
